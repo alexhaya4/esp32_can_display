@@ -1,0 +1,15 @@
+{
+    "idf.adapterTargetName": "esp32s3",
+    "idf.customExtraPaths": "components/lvgl/lvgl/src",
+    "idf.customExtraVars": {
+        "EXTRA_COMPONENT_DIRS": "components"
+    },
+    "idf.flashType": "UART",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/**",
+        "${config:idf.espIdfPath}/components/**",
+        "${workspaceFolder}/build/config",
+        "${workspaceFolder}/components/lvgl/lvgl/src",
+        "${workspaceFolder}/components/lvgl/port"
+    ]
+}
